@@ -14,7 +14,6 @@ using ExileCore2.PoEMemory.Components;
 using ExileCore2.PoEMemory.Elements.InventoryElements;
 using ExileCore2.PoEMemory.MemoryObjects;
 using ExileCore2.Shared.Nodes;
-using ImGuiNET;
 using RectangleF = ExileCore2.Shared.RectangleF;
 
 namespace MapModHelper;
@@ -23,6 +22,9 @@ public sealed class MapModHelper : BaseSettingsPlugin<MapModHelperSettings>
 {
     private const string PluginVersion = "v0.1";
     private const int MaxHoverPanelLines = 18;
+
+    // The child window border flag: Border in ImGui.NET 1.90, Borders in Hexa.NET.ImGui, the same bit in both.
+    private const ImGuiChildFlags ChildBorder = (ImGuiChildFlags)1;
 
     private sealed record TextSegment(string Text, Color Color);
     private sealed record PanelLine(IReadOnlyList<TextSegment> Segments);
@@ -413,7 +415,7 @@ public sealed class MapModHelper : BaseSettingsPlugin<MapModHelperSettings>
 
         var selected = group.SelectedAffixIds ??= [];
         var childHeight = Math.Clamp(affixes.Count * 24 + 28, 150, 430);
-        if (ImGui.BeginChild("##map_affix_list", new Vector2(0, childHeight), ImGuiChildFlags.Border))
+        if (ImGui.BeginChild("##map_affix_list", new Vector2(0, childHeight), ChildBorder))
         {
             foreach (var affix in affixes)
             {
