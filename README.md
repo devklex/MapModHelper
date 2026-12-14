@@ -30,3 +30,8 @@ This keeps fixed categories in fixed places so multiple active rules do not over
 Place this folder under `Plugins/Source/MapModHelper` in an ExileCore2 install and let ExileCore2 build source plugins on launch.
 
 The bundled `data/waystone_data.json` file is included with the plugin. When game patches add or change waystone information, new plugin builds will include an updated data file.
+
+## Compatibility
+
+- Builds on ExileCore2's .NET 10 builds (261201 and later, which use Hexa.NET.ImGui) and on the older .NET 8 builds (ImGui.NET). The project file picks the right one from the ExileCore2 folder, so there is nothing to set.
+- The waystone data matches Path of Exile 2 1.0 (game data of 14 December 2026). "Damage as Extra Fire" waystones count toward Monster Effectiveness (`E`), as they do in game.

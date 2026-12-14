@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-25T02:12:31Z",
+  "generatedAt": "2026-12-14T17:57:12Z",
   "source": "bundled MapModHelper waystone data",
   "notes": [
     "Runtime plugin uses this bundled file and does not require any external data folders.",
@@ -236,7 +236,7 @@
     "MapMonsterDamageAsFire1": [
       "map_monsters_%_all_damage_to_gain_as_fire",
       "map_map_item_drop_chance_+%_final_from_map",
-      "map_monster_potency_+%",
+      "map_monster_potency_+%_final_from_map",
       "",
       "",
       ""
@@ -244,7 +244,7 @@
     "MapMonsterDamageAsFire2": [
       "map_monsters_%_all_damage_to_gain_as_fire",
       "map_map_item_drop_chance_+%_final_from_map",
-      "map_monster_potency_+%",
+      "map_monster_potency_+%_final_from_map",
       "",
       "",
       ""
@@ -252,7 +252,7 @@
     "MapMonsterDamageAsFire3": [
       "map_monsters_%_all_damage_to_gain_as_fire",
       "map_map_item_drop_chance_+%_final_from_map",
-      "map_monster_potency_+%",
+      "map_monster_potency_+%_final_from_map",
       "",
       "",
       ""
@@ -260,7 +260,7 @@
     "MapMonsterDamageAsFire4": [
       "map_monsters_%_all_damage_to_gain_as_fire",
       "map_map_item_drop_chance_+%_final_from_map",
-      "map_monster_potency_+%",
+      "map_monster_potency_+%_final_from_map",
       "",
       "",
       ""
@@ -967,7 +967,7 @@
     },
     {
       "id": "MapMonsterDamageAsFire",
-      "label": "Monsters deal (20-24)% of Damage as Extra Fire / 15% more Waystones found in Area / Monsters have 16% increased Effectiveness",
+      "label": "Monsters deal (20-24)% of Damage as Extra Fire / 15% more Waystones found in Area / Monsters have 16% more Effectiveness",
       "category": "Prefix",
       "modIds": [
         "MapMonsterDamageAsFire1",
